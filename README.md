@@ -7,7 +7,7 @@ Food, ink, content and systems. Four fronts held together by the same method: me
 ## What I run
 
 **SUSTANCIA** · food operation
-Three months of testing and observation. I cooked the full cycle, measured times, costs and waste, and built the software that will hold it: order page, order log, WhatsApp confirmations and a recipe book for the kitchen. All of it by directing AI agents. Distribution starts in January, minimum target 15 customers.
+Three months of testing and observation. I cooked the full cycle, measured times, costs and waste, and built the software that will hold it: order page, order log, WhatsApp confirmations and a recipe book for the kitchen. All of it by directing AI agents.
 → [sustancia.vercel.app](https://sustancia.vercel.app)
 
 **soyluisarca.com** · this site
@@ -27,13 +27,6 @@ What I learn while building, published as it happens and not once it looks good.
 Operations and customer support roles, inbound, async friendly. Mexico City, English and Spanish at full professional level.
 
 [Resume (PDF)](https://soyluisarca.com/assets/Luis-Arriaga-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/soyluisarca) · [soyluisarca@gmail.com](mailto:soyluisarca@gmail.com)
-
-## Before this
-
-- **2018 · 2022 · Bacalar.** Hotel, marina and restaurant at the same time. Then a hostel, a bakery and bike rental, my own. Four years learning to cover shifts and to say no.
-- **2014 · 2018 · Trust and selling.** Ontological coaching, real estate and a distribution network. Three ways of selling something that does not exist yet.
-- **2019 · 2020 · Support.** Contact queues with response targets and a note on every one. In English, with the angry customer on the other side.
-- **2024 · 2026 · Street.** Driving is operations too: routes, fares, payments and problems solved in person, with the customer sitting next to me.
 
 ## Repos
 
