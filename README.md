@@ -1,25 +1,46 @@
-# 👋 Hi, I'm Luis Arriaga (@soyluisarca)
+# Luis Arriaga · @soyluisarca
 
-**Entrepreneur building agent systems with Hermes AI. No dev background — designed, not coded.**
+**Operator, Mexico City.** I run things, then build what holds them up.
 
-I run 3 businesses across completely different industries on a single agent system: an AI brand, a tattooing career (luarca.ttt), and a meal prep business (Sustancia). I'm not an engineer. I design agent systems that run my businesses in production — for real, not as demos.
+Food, ink, content and systems. Four fronts held together by the same method: measure it, write the process down, and don't let go until it runs without me.
 
-## 🧠 What I do
+## What I run
 
-- **Build** AI agent systems (with Hermes Agent) that operate my 3 businesses — no demos, real production.
-- **Operate** tattooing, meal prep, and AI on one agent architecture.
-- **Share** the process in public: the real projects, the failures, what I learn.
+**SUSTANCIA** · food operation
+Three months of testing and observation. I cooked the full cycle, measured times, costs and waste, and built the software that will hold it: order page, order log, WhatsApp confirmations and a recipe book for the kitchen. All of it by directing AI agents. Distribution starts in January, minimum target 15 customers.
+→ [sustancia.vercel.app](https://sustancia.vercel.app)
 
-## 📦 Projects
+**soyluisarca.com** · this site
+What you are looking at. Design, content and deploy with AI agents. If you want to know how I work without me telling you, this page is the proof: I built it by directing machines, no studio and no template.
+→ [soyluisarca.com](https://soyluisarca.com)
 
-| Project | What it is | What it proves |
-|---|---|---|
-| **Hermes Petdex** | Visual catalog of 4,824 pets for Hermes Agent, with semantic search | Product design + taxonomy + shipping |
-| **Sustancia** | Meal prep operation run by agents (menu, orders, routes, finances) | Agent systems in real production |
-| **luarca.ttt** | My tattooing career, operated with the same system | Multi-business, one system |
+**luarca.ttt** · the craft
+Tattooing. Pulse, judgment and repetition, with someone else on the other end of the needle. All the work, the booking and the contact live on Instagram.
+→ [@luarca.ttt](https://www.instagram.com/luarca.ttt/)
 
-## 🔗 Find me
+**Field Notes** · articles
+What I learn while building, published as it happens and not once it looks good. Agent architecture, audits, operating decisions and the mistakes that came before them. Ten notes so far.
+→ [soyluisarca.com/writing](https://soyluisarca.com/writing/)
 
-- **X:** [@soyluisarca](https://x.com/soyluisarca) — building in public, EN
-- **LinkedIn:** soyluisarca — the same process, in Spanish, for MX business
-- **Web:** soyluisarca.com
+## Open to remote work
+
+Operations and customer support roles, inbound, async friendly. Mexico City, English and Spanish at full professional level.
+
+[Resume (PDF)](https://soyluisarca.com/assets/Luis-Arriaga-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/soyluisarca) · [soyluisarca@gmail.com](mailto:soyluisarca@gmail.com)
+
+## Before this
+
+- **2018 · 2022 · Bacalar.** Hotel, marina and restaurant at the same time. Then a hostel, a bakery and bike rental, my own. Four years learning to cover shifts and to say no.
+- **2014 · 2018 · Trust and selling.** Ontological coaching, real estate and a distribution network. Three ways of selling something that does not exist yet.
+- **2019 · 2020 · Support.** Contact queues with response targets and a note on every one. In English, with the angry customer on the other side.
+- **2024 · 2026 · Street.** Driving is operations too: routes, fares, payments and problems solved in person, with the customer sitting next to me.
+
+## Repos
+
+- **[hermes-preflight](https://github.com/soyluisarca/hermes-preflight)**: dry run gate for agent commands. Shows the exact diff, applies only what you approve.
+- **[hermes-petdex](https://github.com/soyluisarca/hermes-petdex)**: visual catalog of 4,824 mascots with semantic search.
+- **[soyluisarca-website](https://github.com/soyluisarca/soyluisarca-website)**: mirror of this site.
+
+No team, no agency. Everything running here has a process, a log and a note on why it changed.
+
+Mexico City · [soyluisarca.com](https://soyluisarca.com) · [LinkedIn](https://www.linkedin.com/in/soyluisarca) · [X](https://x.com/soyluisarca)
