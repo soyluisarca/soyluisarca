@@ -38,8 +38,9 @@ Operations and customer support roles, inbound, async friendly. Mexico City, Eng
 ## Repos
 
 - **[hermes-preflight](https://github.com/soyluisarca/hermes-preflight)**: dry run gate for agent commands. Shows the exact diff, applies only what you approve.
-- **[hermes-petdex](https://github.com/soyluisarca/hermes-petdex)**: visual catalog of 4,824 mascots with semantic search.
-- **[soyluisarca-website](https://github.com/soyluisarca/soyluisarca-website)**: mirror of this site.
+- **[elquecevichon](https://github.com/soyluisarca/elquecevichon)**: restaurant site and print pieces for a client in Cuernavaca. Menu board, flyers, QR, landing page.
+- **[soyluisarca-website](https://github.com/soyluisarca/soyluisarca-website)**: source of this site. Static HTML and CSS, bilingual ES/EN, deployed on Vercel.
+- **SUSTANCIA** (private): ordering app for a meal prep kitchen, live at [sustancia.vercel.app](https://sustancia.vercel.app). Repo stays closed because it holds real customer and payment data.
 
 No team, no agency. Everything running here has a process, a log and a note on why it changed.
 
